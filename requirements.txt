@@ -10,4 +10,7 @@ whitebox
 seamless_3dep
 pystac-client
 planetary-computer
-elapid
+# Pinned to the versions the recorded run used (maxent-ipynb.log): elapid 1.0.4
+# pulls scikit-learn 1.9.1, whose hinge transform is ~2x slower than 1.6.1.
+elapid==1.0.4
+scikit-learn==1.9.1
