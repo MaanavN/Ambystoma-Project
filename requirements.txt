@@ -14,3 +14,6 @@ planetary-computer
 # pulls scikit-learn 1.9.1, whose hinge transform is ~2x slower than 1.6.1.
 elapid==1.0.4
 scikit-learn==1.9.1
+# Spatial SSL pipeline (SSL_data_prep.ipynb, SSL_pretrain.ipynb)
+torch>=2.2
+einops>=0.7

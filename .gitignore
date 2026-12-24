@@ -223,5 +223,6 @@ temp/
 # vscode settings
 .vscode
 
-# MaxEnt model implementation plan
+# Implementation plans
 MaxEnt_plan.md
+SSL_model_plan.md
